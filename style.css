@@ -1,0 +1,273 @@
+/* --- TEMEL AYARLAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; 
+}
+
+body {
+    background-color: #0f172a; /* Koyu lacivert arka plan */
+    color: #e2e8f0; /* Açık gri okunaklı metin */
+    line-height: 1.6;
+}
+
+/* --- ÜST MENÜ (NAVBAR) --- */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: rgba(15, 23, 42, 0.95); 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); 
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #38bdf8; /* Açık neon mavi logo */
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #38bdf8; 
+}
+
+/* --- KARŞILAMA EKRANI (HERO) --- */
+.hero {
+    min-height: 100vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: #f8fafc; 
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #94a3b8; 
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease; 
+    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.3);
+}
+
+.btn:hover {
+    background-color: #0ea5e9;
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.5);
+}
+
+/* --- PROJELER BÖLÜMÜ --- */
+.projects {
+    padding: 100px 10%;
+    background-color: #0f172a;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #f8fafc;
+    margin-bottom: 50px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    width: 50%;
+    height: 3px;
+    background: #38bdf8;
+    position: absolute;
+    bottom: -10px;
+    left: 25%;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px;
+}
+
+.project-card {
+    background: #1e293b; 
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(56, 189, 248, 0.15); 
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.project-card p {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+.tags {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tags span {
+    background: #334155;
+    color: #cbd5e1;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* --- KAYDIRMA ANİMASYONLARI SİHİRBAZI --- */
+.gizli {
+    opacity: 0;
+    transform: translateY(100px); 
+    transition: all 0.8s ease-out;
+}
+
+.soldan-gizli {
+    opacity: 0;
+    transform: translateX(-100px); 
+    transition: all 0.8s ease-out;
+}
+
+.sagdan-gizli {
+    opacity: 0;
+    transform: translateX(100px); 
+    transition: all 0.8s ease-out;
+}
+
+.goster {
+    opacity: 1;
+    transform: translate(0);
+}
+
+.project-card:nth-child(1) { transition-delay: 0.1s; }
+.project-card:nth-child(2) { transition-delay: 0.3s; }
+.project-card:nth-child(3) { transition-delay: 0.5s; }
+
+/* --- İLETİŞİM BÖLÜMÜ --- */
+.contact {
+    padding: 100px 10%;
+    background-color: #1e293b; /* Projelerden bir tık farklı tonda lacivert */
+    text-align: center;
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #0f172a;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Kutucukların Tasarımı */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    color: #f8fafc;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+/* Kutucuğa tıklayınca etrafı parlasın */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+/* Sosyal Medya Butonları */
+.social-links {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #334155;
+}
+
+.social-links p {
+    margin-bottom: 15px;
+    color: #94a3b8;
+}
+
+.social-btn {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 8px 20px;
+    background-color: #334155;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    background-color: #38bdf8;
+    color: #0f172a;
+}

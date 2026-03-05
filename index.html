@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benim Portfolyom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Portfolyo</div>
+            <ul class="nav-links">
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#projeler">Projeler</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hakkimda" class="hero">
+        <div class="hero-content gizli">
+            <h1>Merhaba, Ben Büşra Okcan</h1>
+            <p>3. Sınıf Bilgisayar Mühendisliği Öğrencisiyim. Kod yazmayı, yeni teknolojiler öğrenmeyi ve harika uygulamalar geliştirmeyi seviyorum.</p>
+            <a href="#projeler" class="btn">Çalışmalarımı İncele</a>
+        </div>
+    </section>
+
+    <section id="projeler" class="projects">
+        <h2 class="section-title gizli">Projelerim</h2>
+        
+        <div class="project-grid">
+            <div class="project-card soldan-gizli">
+                <h3>MüzikModum</h3>
+                <p>Android Studio ve Java kullanarak geliştirdiğim, kullanıcı deneyimi odaklı mobil uygulama projesi.</p>
+                <div class="tags">
+                    <span>Java</span>
+                    <span>Android Studio</span>
+                </div>
+            </div>
+
+            <div class="project-card gizli">
+                <h3>VınVın Sistemi</h3>
+                <p>Ekip olarak geliştirdiğimiz, donanım ve yazılımın entegre çalıştığı scooter kiralama sistemi.</p>
+                <div class="tags">
+                    <span>Veritabanı</span>
+                    <span>Takım Çalışması</span>
+                </div>
+            </div>
+
+            <div class="project-card sagdan-gizli">
+                <h3>Görüntü İşleme Çalışmaları</h3>
+                <p>Görüntü işleme teknikleri ve algoritmaları üzerine yaptığım akademik ve kişisel uygulamalar.</p>
+                <div class="tags">
+                    <span>Computer Vision</span>
+                    <span>OpenCV</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="iletisim" class="contact">
+        <h2 class="section-title gizli">Bana Ulaşın</h2>
+        
+        <div class="contact-container gizli">
+            <form class="contact-form">
+                <input type="text" placeholder="Adınız Soyadınız" required>
+                <input type="email" placeholder="E-posta Adresiniz" required>
+                <textarea rows="5" placeholder="Mesajınız..." required></textarea>
+                <button type="submit" class="btn">Gönder</button>
+            </form>
+            
+            <div class="social-links">
+                <p>Veya sosyal medya üzerinden ulaşın:</p>
+                <a href="https://github.com/godlyx" class="social-btn">GitHub</a>
+                <a href="#" class="social-btn">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
