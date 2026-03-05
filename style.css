@@ -271,3 +271,43 @@ nav {
     background-color: #38bdf8;
     color: #0f172a;
 }
+/* --- MOBİL UYUMLULUK (RESPONSIVE DESIGN) --- */
+
+@media (max-width: 768px) {
+    /* Menü Ayarları: Yan yana duran linkleri alt alta alıp boşlukları daraltıyoruz */
+    nav {
+        flex-direction: column;
+        padding: 15px 5%;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        font-size: 0.9rem;
+    }
+
+    /* Karşılama Ekranı: Devasa başlıkları telefon ekranına sığdırıyoruz */
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+
+    /* Sayfa Boşlukları: Sağdan soldan çok fazla boşluk kalmasın */
+    .projects, .contact {
+        padding: 60px 5%;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    /* Animasyon Düzeltmesi: Mobilde sağdan soldan gelen animasyonlar ekranı taşırabilir.
+       Bu yüzden mobilde hepsinin sadece aşağıdan hafifçe belirerek gelmesini sağlıyoruz. */
+    .soldan-gizli, .sagdan-gizli {
+        transform: translateY(50px); 
+    }
+}
